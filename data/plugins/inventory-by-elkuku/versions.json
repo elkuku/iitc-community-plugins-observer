@@ -20,6 +20,13 @@
       "snapshotFile": "2026-11-21.user.js",
       "sha256": "76bca63c298308ddea9c8aede7cf2471b913c2acc43a62811181396af4f6ec66",
       "fetchedAt": "2026-11-21T07:48:32.798Z"
+    },
+    {
+      "version": "0.15",
+      "date": "2026-12-08",
+      "snapshotFile": "2026-12-08.user.js",
+      "sha256": "e30fecf137b86e251f25dfbfc4315141792ba7c6bdab53d988116d72f3c8411f",
+      "fetchedAt": "2026-12-08T11:26:07.891Z"
     }
   ]
 }
